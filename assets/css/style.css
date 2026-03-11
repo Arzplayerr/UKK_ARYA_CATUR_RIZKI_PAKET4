@@ -1,0 +1,167 @@
+/* ===================================================
+   AUTH — Login Page Stylesheet
+=================================================== */
+
+body.auth-body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+}
+
+/* ── Card ── */
+.auth-card {
+  border: none;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  max-width: 440px;
+  width: 100%;
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Card Header ── */
+.auth-header {
+  background: linear-gradient(135deg, var(--dark-start), var(--dark-end));
+  color: #fff;
+  padding: 35px 40px 30px;
+  text-align: center;
+}
+.auth-header .auth-icon {
+  font-size: 3rem;
+  color: #ffc107;
+  display: block;
+  margin-bottom: 10px;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+.auth-header h4 {
+  font-weight: 700;
+  margin-bottom: 4px;
+  letter-spacing: 0.3px;
+}
+.auth-header small {
+  opacity: 0.7;
+  font-size: 0.85rem;
+}
+
+/* ── Card Body ── */
+.auth-body {
+  padding: 35px 40px;
+  background: #fff;
+}
+
+/* ── Form ── */
+.auth-body .form-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #495057;
+  margin-bottom: 5px;
+}
+.auth-body .form-control {
+  padding: 11px 14px;
+}
+
+/* ── Submit Button ── */
+.btn-auth {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  font-weight: 700;
+  color: #fff;
+  width: 100%;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+}
+.btn-auth:hover {
+  opacity: 0.9;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+.btn-auth:active {
+  transform: translateY(0);
+}
+
+/* ── Info Box ── */
+.auth-info-box {
+  background: #f8f9fa;
+  border-left: 4px solid var(--primary-start);
+  border-radius: var(--radius-sm);
+  padding: 12px 15px;
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin-top: 15px;
+}
+
+/* ── Divider ── */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  color: #adb5bd;
+  font-size: 0.8rem;
+  margin: 20px 0;
+}
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #dee2e6;
+}
+.auth-divider span {
+  padding: 0 12px;
+}
+
+/* ── Password strength indicator ── */
+.password-strength {
+  height: 4px;
+  border-radius: 2px;
+  margin-top: 6px;
+  transition: var(--transition);
+}
+.strength-weak {
+  background: #f5576c;
+  width: 33%;
+}
+.strength-medium {
+  background: #ffc107;
+  width: 66%;
+}
+.strength-strong {
+  background: #43e97b;
+  width: 100%;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .auth-header {
+    padding: 25px 25px 20px;
+  }
+  .auth-body {
+    padding: 25px;
+  }
+}

@@ -1,0 +1,295 @@
+/* ===================================================
+   ADMIN PANEL — Stylesheet
+=================================================== */
+
+body.admin-body {
+  background: #f0f2f5;
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    var(--dark-start) 0%,
+    var(--dark-end) 100%
+  );
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  overflow-y: auto;
+  transition: var(--transition);
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ── Sidebar Brand ── */
+.sidebar .brand {
+  padding: 22px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sidebar .brand-icon {
+  font-size: 1.6rem;
+  color: #ffc107;
+}
+.sidebar .brand-text h5 {
+  color: #fff;
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.sidebar .brand-text small {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.75rem;
+}
+
+/* ── Sidebar Nav Section Label ── */
+.sidebar .nav-section {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 18px 20px 6px;
+  font-weight: 600;
+}
+
+/* ── Sidebar Nav Link ── */
+.sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.65);
+  padding: 10px 15px;
+  border-radius: var(--radius-sm);
+  margin: 2px 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: var(--transition);
+}
+.sidebar .nav-link i {
+  width: 20px;
+  font-size: 1rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+.sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transform: translateX(3px);
+}
+.sidebar .nav-link.active {
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.7),
+    rgba(118, 75, 162, 0.7)
+  );
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+.sidebar .nav-link .badge-count {
+  margin-left: auto;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 0.2em 0.5em;
+  border-radius: 20px;
+}
+
+/* ── Main Content ── */
+.main-content {
+  margin-left: 260px;
+  padding: 25px 30px;
+  min-height: 100vh;
+  transition: var(--transition);
+}
+
+/* ── Topbar ── */
+.topbar {
+  background: #fff;
+  padding: 14px 22px;
+  border-radius: var(--radius-md);
+  margin-bottom: 25px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.topbar-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #343a40;
+  margin: 0;
+}
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.topbar-user {
+  font-size: 0.85rem;
+  color: #6c757d;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ── Stat Cards ── */
+.stat-card {
+  border: none;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+  overflow: hidden;
+}
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+.stat-card .card-body {
+  padding: 20px 22px;
+}
+.stat-card .stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.stat-card .stat-label {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+.stat-card .stat-icon {
+  font-size: 2.8rem;
+  opacity: 0.3;
+}
+
+/* ── Gradient Backgrounds for Stat Cards ── */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2) !important;
+}
+.bg-gradient-info {
+  background: linear-gradient(135deg, #4facfe, #00f2fe) !important;
+}
+.bg-gradient-success {
+  background: linear-gradient(135deg, #43e97b, #38f9d7) !important;
+}
+.bg-gradient-danger {
+  background: linear-gradient(135deg, #f093fb, #f5576c) !important;
+}
+.bg-gradient-warning {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f) !important;
+}
+.bg-gradient-dark {
+  background: linear-gradient(135deg, #434343, #000000) !important;
+}
+
+/* ── Content Card (Table/Form Container) ── */
+.content-card {
+  background: #fff;
+  border-radius: var(--radius-md);
+  padding: 25px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 25px;
+}
+.content-card .card-header-custom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f8f9fa;
+}
+.content-card .card-header-custom h6 {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin: 0;
+  color: #343a40;
+}
+
+/* ── Book Cover Thumbnail ── */
+.book-thumb {
+  width: 45px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.book-thumb-placeholder {
+  width: 45px;
+  height: 60px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.2rem;
+}
+
+/* ── Status Badges ── */
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffc107;
+}
+.status-approved {
+  background: #cff4fc;
+  color: #055160;
+  border: 1px solid #0dcaf0;
+}
+.status-borrowed {
+  background: #cfe2ff;
+  color: #084298;
+  border: 1px solid #0d6efd;
+}
+.status-returned {
+  background: #d1e7dd;
+  color: #0a3622;
+  border: 1px solid #198754;
+}
+.status-rejected {
+  background: #f8d7da;
+  color: #842029;
+  border: 1px solid #dc3545;
+}
+.status-overdue {
+  background: #f8d7da;
+  color: #842029;
+  border: 1px solid #dc3545;
+}
+
+/* ── Mobile Sidebar Toggle ── */
+.sidebar-toggle-btn {
+  display: none;
+}
+.sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+/* ── Responsive ── */
+@media (max-width: 992px) {
+  .sidebar {
+    left: -260px;
+  }
+  .sidebar.open {
+    left: 0;
+  }
+  .sidebar-overlay.show {
+    display: block;
+  }
+  .main-content {
+    margin-left: 0;
+    padding: 15px;
+  }
+  .sidebar-toggle-btn {
+    display: block;
+  }
+}
